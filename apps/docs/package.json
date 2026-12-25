@@ -13,6 +13,8 @@
     "@my-ui-kit/utils": "workspace:*",
     "@types/react": "^18",
     "@types/react-dom": "^18",
+    "antd": "^5",
+    "dayjs": "^1",
     "dumi": "^2",
     "react": "^18",
     "react-dom": "^18",

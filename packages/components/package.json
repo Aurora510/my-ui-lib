@@ -34,15 +34,18 @@
   },
   "peerDependencies": {
     "react": ">=16.9.0",
-    "react-dom": ">=16.9.0"
+    "react-dom": ">=16.9.0",
+    "antd": "^5.0.0"
   },
   "dependencies": {
-    "@my-ui-kit/utils": "workspace:*"
+    "@my-ui-kit/utils": "workspace:*",
+    "@my-ui-kit/theme": "workspace:*"
   },
   "devDependencies": {
     "@testing-library/react": "^16",
     "@types/react": "^18",
     "@types/react-dom": "^18",
+    "antd": "^5",
     "father": "^4",
     "jsdom": "^25",
     "less": "^4",
